@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "banddygraph"
+version = "0.1.0"
+description = "Band-specific dynamic sensor graphs for cross-subject depression recognition from resting-state EEG"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "mne>=1.7",
+    "scikit-learn>=1.4",
+    "h5py>=3.10",
+]
+
+[tool.setuptools]
+packages = ["banddygraph"]
+package-dir = {banddygraph = "."}
+include-package-data = false
